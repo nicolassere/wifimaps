@@ -1,0 +1,18 @@
+
+# Android SDK / herramientas grandes
+commandlinetools-*_latest.zip
+/platform-tools/
+/cmdline-tools/
+/tools/
+
+# Android SDK / herramientas grandes
+commandlinetools-*_latest.zip
+/platform-tools/
+/cmdline-tools/
+/tools/
+
+# Android SDK / herramientas grandes
+commandlinetools-*_latest.zip*
+/cmdline-tools/
+/platform-tools/
+/tools/
